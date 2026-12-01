@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Oauth&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Oauth banner" />
+# MuseAi-Oauth
+> Sign in with MuseAI — a copyable login-button example with OAuth + PKCE S256 and a static demo. Server not live.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 # Sign in with MuseAI
 
 <img width="1329" height="720" alt="Screenshot 2026-10-29 190415" src="https://github.com/user-attachments/assets/ddf5d7c8-4dea-46b2-a188-fd8c4629692e" />

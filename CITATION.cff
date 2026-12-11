@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Oauth
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Sign in with MuseAI — a copyable login-button example with OAuth + PKCE S256 and a static demo. Server not live."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Oauth"
+url: "https://museaibot.github.io/MuseAi-Oauth/"
+license: MIT
+keywords:
+  - oauth
+  - muse-ai
+  - museaibot
